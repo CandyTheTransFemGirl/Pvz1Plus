@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "statPolicy": "Original PvZ1 base stats; missing fields are not yet verified",
+  "plants": [
+    {
+      "id": "peashooter",
+      "name": "Peashooter",
+      "origin": "PvZ1",
+      "sun": 100,
+      "rechargeSeconds": 7.5,
+      "source": "https://plantsvszombies.wiki.gg/wiki/Peashooter_(PvZ)"
+    },
+    {
+      "id": "sunflower",
+      "name": "Sunflower",
+      "origin": "PvZ1",
+      "sun": 50,
+      "rechargeSeconds": 7.5,
+      "source": "https://plantsvszombies.wiki.gg/wiki/Sunflower_(PvZ)"
+    },
+    {
+      "id": "cherry_bomb",
+      "name": "Cherry Bomb",
+      "origin": "PvZ1",
+      "sun": 150,
+      "rechargeSeconds": 50,
+      "source": "https://plantsvszombies.wiki.gg/wiki/Cherry_Bomb_(PvZ)"
+    },
+    {
+      "id": "wall_nut",
+      "name": "Wall-nut",
+      "origin": "PvZ1",
+      "sun": 50,
+      "rechargeSeconds": 30,
+      "source": "https://plantsvszombies.wiki.gg/wiki/Wall-nut_(PvZ)"
+    },
+    {
+      "id": "potato_mine",
+      "name": "Potato Mine",
+      "origin": "PvZ1",
+      "sun": 25,
+      "rechargeSeconds": 30,
+      "source": "https://plantsvszombies.wiki.gg/wiki/Potato_Mine_(PvZ)"
+    },
+    {
+      "id": "snow_pea",
+      "name": "Snow Pea",
+      "origin": "PvZ1",
+      "sun": 175,
+      "rechargeSeconds": 7.5,
+      "source": "https://plantsvszombies.wiki.gg/wiki/Snow_Pea_(PvZ)"
+    }
+  ],
+  "zombies": [
+    {
+      "id": "basic_zombie",
+      "name": "Basic Zombie",
+      "origin": "PvZ1",
+      "source": "https://plantsvszombies.wiki.gg/wiki/Basic_Zombie_(PvZ)"
+    },
+    {
+      "id": "flag_zombie",
+      "name": "Flag Zombie",
+      "origin": "PvZ1",
+      "source": "https://plantsvszombies.wiki.gg/wiki/Flag_Zombie_(PvZ)"
+    },
+    {
+      "id": "conehead_zombie",
+      "name": "Conehead Zombie",
+      "origin": "PvZ1",
+      "source": "https://plantsvszombies.wiki.gg/wiki/Conehead_Zombie_(PvZ)"
+    },
+    {
+      "id": "buckethead_zombie",
+      "name": "Buckethead Zombie",
+      "origin": "PvZ1",
+      "source": "https://plantsvszombies.wiki.gg/wiki/Buckethead_Zombie_(PvZ)"
+    },
+    {
+      "id": "pole_vaulting_zombie",
+      "name": "Pole Vaulting Zombie",
+      "origin": "PvZ1",
+      "source": "https://plantsvszombies.wiki.gg/wiki/Pole_Vaulting_Zombie_(PvZ)"
+    }
+  ],
+  "abilities": [
+    {
+      "id": "plant_food",
+      "name": "Plant Food"
+    },
+    {
+      "id": "wall_nut_first_aid",
+      "name": "Wall-nut First Aid"
+    }
+  ],
+  "customPlants": [],
+  "customZombies": []
+}
