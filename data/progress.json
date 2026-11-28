@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "nextLevel": "1-6",
+  "coins": 50,
+  "unlockedPlants": [
+    "peashooter",
+    "sunflower",
+    "wall_nut",
+    "potato_mine",
+    "snow_pea"
+  ],
+  "unconfirmedPlants": [
+    "cabbage_pult",
+    "cherry_bomb"
+  ],
+  "encounteredZombies": [],
+  "unconfirmedZombies": [
+    "basic_zombie",
+    "flag_zombie",
+    "conehead_zombie"
+  ],
+  "unlockedAbilities": [
+    "plant_food",
+    "wall_nut_first_aid"
+  ],
+  "provisional": true
+}
